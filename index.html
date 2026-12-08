@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Hotel — Уют и роскошь в сердце города</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключение шрифта Inter и иконок FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Grand<span>Hotel</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#rooms">Номера</a></li>
+                    <li><a href="#amenities">Услуги</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="#booking" class="btn btn-primary">Забронировать</a>
+            <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Ваш идеальный отдых начинается здесь</h1>
+            <p>Насладитесь атмосферой комфорта, безупречным сервисом и незабываемыми видами.</p>
+            <a href="#booking" class="btn btn-large btn-primary">Выбрать номер</a>
+        </div>
+    </section>
+
+    <!-- Форма быстрого бронирования -->
+    <section class="booking-bar-section" id="booking">
+        <div class="container">
+            <form class="booking-form" id="bookingForm">
+                <div class="form-group">
+                    <label><i class="fa-solid fa-calendar-days"></i> Заезд</label>
+                    <input type="date" required id="checkIn">
+                </div>
+                <div class="form-group">
+                    <label><i class="fa-solid fa-calendar-days"></i> Выезд</label>
+                    <input type="date" required id="checkOut">
+                </div>
+                <div class="form-group">
+                    <label><i class="fa-solid fa-user"></i> Гости</label>
+                    <select id="guests">
+                        <option value="1">1 Взрослый</option>
+                        <option value="2" selected>2 Гостя</option>
+                        <option value="3">3 Гостя</option>
+                        <option value="4">4 Гостя</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Проверить наличие</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section class="about section" id="about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2>Добро пожаловать в Grand Hotel</h2>
+                <p>Мы предлагаем идеальное сочетание современного комфорта и традиционного гостеприимства. Наши номера оформлены с элегантностью, а персонал готов окружить вас заботой 24/7.</p>
+                <ul class="about-features">
+                    <li><i class="fa-solid fa-check"></i> Центр города</li>
+                    <li><i class="fa-solid fa-check"></i> Бесплатный Wi-Fi</li>
+                    <li><i class="fa-solid fa-check"></i> Спа и бассейн</li>
+                    <li><i class="fa-solid fa-check"></i> Ресторан высокой кухни</li>
+                </ul>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Отель">
+            </div>
+        </div>
+    </section>
+    <!-- Номера -->
+    <section class="rooms section bg-light" id="rooms">
+        <div class="container">
+            <div class="section-title">
+                <h2>Наши номера</h2>
+                <p>Выберите вариант, который подойдет именно вам</p>
+            </div>
+            <div class="rooms-grid">
+                <!-- Карточка 1 -->
+                <div class="room-card">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=600&q=80" alt="Стандартный номер">
+                    <div class="room-content">
+                        <h3>Стандартный номер</h3>
+                        <p class="room-price">от <strong>$120</strong> / ночь</p>
+                        <ul class="room-details">
+                            <li><i class="fa-solid fa-maximize"></i> 25 м²</li>
+                            <li><i class="fa-solid fa-bed"></i> Двуспальная кровать</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline">Забронировать</a>
+                    </div>
+                </div>
+                <!-- Карточка 2 -->
+                <div class="room-card">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" alt="Делюкс">
+                    <div class="room-content">
+                        <h3>Номер Делюкс</h3>
+                        <p class="room-price">от <strong>$200</strong> / ночь</p>
+                        <ul class="room-details">
+                            <li><i class="fa-solid fa-maximize"></i> 40 м²</li>
+                            <li><i class="fa-solid fa-city"></i> Вид на город</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline">Забронировать</a>
+                    </div>
+                </div>
+                <!-- Карточка 3 -->
+                <div class="room-card">
+                    <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=600&q=80" alt="Президентский люкс">
+                    <div class="room-content">
+                        <h3>Президентский люкс</h3>
+                        <p class="room-price">от <strong>$450</strong> / ночь</p>
+                        <ul class="room-details">
+                            <li><i class="fa-solid fa-maximize"></i> 85 м²</li>
+                            <li><i class="fa-solid fa-spa"></i> Собственная терраса</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline">Забронировать</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="amenities section" id="amenities">
+        <div class="container">
+            <div class="section-title">
+                <h2>Удобства и услуги</h2>
+                <p>Все для вашего комфортного пребывания</p>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <i class="fa-solid fa-utensils"></i>
+                    <h3>Ресторан и Бар</h3>
+                    <p>Изысканные блюда от шеф-повара круглосуточно.</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fa-solid fa-person-swimming"></i>
+                    <h3>Бассейн и Спа</h3>
+                    <p>Открытый бассейн, сауна и массажные кабинеты.</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fa-solid fa-car"></i>
+                    <h3>Трансфер</h3>
+                    <p>Встреча в аэропорту и аренда автомобилей.</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    <h3>Фитнес-центр</h3>
+                    <p>Современное тренажерное оборудование.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Контакты и Футер -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo">Grand<span>Hotel</span></a>
+                <p>Ваш второй дом вдали от дома. Исключительный сервис и уют в каждой детали.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Контакты</h3>
+                <p><i class="fa-solid fa-location-dot"></i> ул. Примерная, 123, Город</p>
+                <p><i class="fa-solid fa-phone"></i> +998 (90) 123-45-67</p>
+                <p><i class="fa-solid fa-envelope"></i> info@grandhotel.com</p>
+            </div>
+            <div class="footer-col">
+                <h3>Социальные сети</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Grand Hotel. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Подключение скрипта -->
+    <script src="script.js"></script>
+</body>
+</html>
